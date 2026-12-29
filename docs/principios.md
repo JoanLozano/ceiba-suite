@@ -31,7 +31,7 @@ Estos principios aplican a todo el código del proyecto. El código va en inglé
 ## Tema
 
 - Los tokens semánticos se definen en `@theme` (sin `inline`), para que el valor se pueda redefinir en tiempo de ejecución.
-- `CustomProvider` acepta `theme.colors` (por ejemplo `primary`) y lo aplica como variables CSS sobre su contenedor. Así cada proyecto configura sus colores sin tocar la librería.
+- `CustomProvider` acepta `colors` (por ejemplo `primary`) y lo aplica como variables CSS sobre su contenedor. Así cada proyecto configura sus colores sin tocar la librería.
 - Modo oscuro: cambian los valores de los tokens semánticos, no se usan clases `dark:`.
 
 ## Mobile first

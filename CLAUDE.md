@@ -22,7 +22,7 @@ Documentos de referencia:
 - Tailwind v4 con `@theme`. Los tokens vienen de Figma: colores, espaciado, tipografía, radios y sombras. Nunca usar valores fuera de los tokens.
 - Props y tipos idénticos a RSuite 6.3.1 (`appearance`, `color`, `size`, etc.). Usar `variant` o `tone` solo para props nuevas que RSuite no tiene.
 - Modo oscuro mediante tokens semánticos reasignados en `@theme`, no con clases `dark:` en los componentes.
-- Tema: `@theme` sin `inline`. `CustomProvider` acepta `theme.colors` para que cada proyecto configure sus colores.
+- Tema: `@theme` sin `inline`. `CustomProvider` acepta `colors` para que cada proyecto configure sus colores; `theme` queda reservado para el modo, como en RSuite.
 - Tipado: TypeScript por defecto, `strict`. La build publica `.d.ts` para uso en JavaScript.
 - Fechas: `date-fns`, con formatos de sus tokens, igual que RSuite.
 - Mobile first: las clases sin prefijo son la base móvil. Breakpoints de Tailwind v4: `sm` 640 px, `md` 768 px, `lg` 1024 px, `xl` 1280 px. Revisar cada componente en 375 px, 768 px y 1280 px.

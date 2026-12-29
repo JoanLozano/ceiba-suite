@@ -32,8 +32,8 @@ src/
   utils/           funciones puras con pruebas unitarias
   hooks/           useX, un archivo por hook
   primitives/      bloques de comportamiento: Portal, FocusScope, Positioner...
-  providers/       CustomProvider (theme, locale, direction)
-  locales/         en.ts (por defecto), es.ts, ...
+  providers/       CustomProvider (locale, rtl, colors)
+  locales/         enGB.ts (por defecto), esES.ts, ...
   components/
     Button/
       Button.tsx
@@ -60,7 +60,7 @@ Reglas de archivos:
 - Los nombres son los de Figma aunque difieran de Tailwind v4: `rounded-sm` mide 2 px (en v4, 4 px) y `shadow-sm` es la sombra más suave (en v4, `shadow-xs`).
 - Figma todavía no define modo oscuro.
 - El modo oscuro cambia los valores de los semánticos (por ejemplo, con un selector de clase en `:root` o `[data-theme]`), no con clases `dark:` en los componentes.
-- Configuración por proyecto: `CustomProvider` acepta `theme.colors` y lo aplica como variables CSS sobre su contenedor. Por ahora solo colores.
+- Configuración por proyecto: `CustomProvider` acepta `colors` y los aplica como variables CSS sobre su contenedor (`display: contents`). Por ahora solo colores. Lo que se monte fuera de ese contenedor, como un portal en `body`, no los hereda: se resuelve con los portales de la Fase 2.
 - Movimiento (duraciones y curvas): pendiente de definir como colección en Figma. Mientras tanto, los valores vienen de `docs/principios.md` cuando se agregue esa sección.
 
 ## Tipado y distribución
@@ -77,8 +77,8 @@ Reglas de archivos:
 
 ## Internacionalización
 
-- Los textos visibles por defecto están en inglés, dentro del propio componente.
-- `CustomProvider` recibe `locale` (por ejemplo `es`) y reemplaza esos textos. El español es un locale más, no un caso especial.
+- Los textos visibles por defecto están en inglés, en `locales/enGB.ts`, con la forma del `locale` de RSuite. Cada componente agrega ahí los suyos.
+- `CustomProvider` recibe `locale` (por ejemplo `esES`) y reemplaza esos textos. El español es un locale más, no un caso especial.
 - Ningún componente tiene textos en español fijos.
 - Las fechas y números se formatean con el locale activo. Si se usa `date-fns`, se importan solo los locales necesarios.
 
