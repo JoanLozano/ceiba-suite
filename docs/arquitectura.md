@@ -103,6 +103,7 @@ Reglas de archivos:
 - Gestor de paquetes: pnpm.
 - Build: Vite en modo librería, con salida ESM y tipos TypeScript.
 - El código publicado usa imports relativos con extensión `.js` (`./Button.js`). `tsc` no traduce el alias `@/` en los `.d.ts`, y sin extensión los tipos no resuelven en proyectos con `moduleResolution: nodenext`.
+- `DOMHelper` reemplaza a `dom-lib` con funciones propias en `utils/dom`. Quedan aplazadas `WheelHandler`, `DOMMouseMoveTracker`, `PointerMoveTracker` y `translateDOMPositionXY` hasta que un componente las necesite.
 - `ceiba-suite/theme.css` publica los tokens, el movimiento y el `@source` de la librería. La aplicación lo importa después de `tailwindcss`.
 - Exports por componente (`ceiba-suite/Button`, etc.) para que las aplicaciones solo carguen lo que usan, y un export principal para el resto.
 - `react` y `react-dom` son peer dependencies (React 19). Ninguna otra dependencia de runtime se publica sin estar aprobada en `docs/dependencias.md`.
