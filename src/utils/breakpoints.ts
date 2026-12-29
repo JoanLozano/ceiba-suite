@@ -65,3 +65,15 @@ const QUERIES = new Map(NAMES.flatMap(entries));
 export function toMediaQuery(query: string): string {
   return QUERIES.get(query) ?? query;
 }
+
+const isBreakpoint = (query: string): query is Breakpoint => Object.hasOwn(MIN_WIDTH, query);
+
+/**
+ * Ordena de menor a mayor si todas las consultas son breakpoints simples. Con rangos o
+ * consultas de CSS no hay un tamaño que comparar y se conserva el orden recibido.
+ */
+export function sortBySize(queries: string[]): string[] {
+  if (!queries.every(isBreakpoint)) return queries;
+
+  return [...queries].sort((a, b) => MIN_WIDTH[a] - MIN_WIDTH[b]);
+}
