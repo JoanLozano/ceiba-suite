@@ -65,5 +65,6 @@ La decisión se toma con pruebas de comportamiento contra la API de RSuite. Cual
 | TypeScript | Aprobar | Tipado por defecto; la build publica `.d.ts`. Fijado en `~6.0`: `typescript-eslint` aún no admite 6.1 ni 7. Licencia Apache-2.0. |
 | `@types/react` | Aprobar | Tipos de React 19 (MIT). |
 | `@types/react-dom` | Aprobar | Tipos de React DOM 19 (MIT). |
+| Vite | Aprobar | Build en modo librería (ver `docs/arquitectura.md`). Licencia MIT. |
 | Stack de pruebas | Pendiente | Joan compartirá la propuesta. Se agregará aquí al aprobarla. |
 | Plugin de límites entre capas (p. ej. `eslint-plugin-boundaries`) | Evaluar | Refuerza la regla de dependencias entre capas sin depender de patrones de rutas relativas. |
