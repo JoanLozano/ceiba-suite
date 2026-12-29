@@ -22,6 +22,8 @@ El código se organiza en capas. Una capa solo depende de las que están por deb
 
 Regla de dependencias: `components` → `hooks` → `utils`, y `components` → `primitives` → `utils`. Ninguna capa importa desde una capa superior. `tokens` no importa código; se consume como clases de Tailwind y variables CSS.
 
+`providers` puede importar `hooks`, `locales` y `utils`; los componentes pueden importar `providers` y `locales`. `locales` no importa otras capas. `pnpm lint` hace cumplir estas reglas (`eslint.config.js`).
+
 ## Estructura de carpetas
 
 ```
@@ -110,7 +112,7 @@ Reglas de archivos:
 - **Accesibilidad**: revisión automática y manual del componente antes del PR.
 - **Responsivo**: revisión en 375 px, 768 px y 1280 px.
 - **Utilidades**: pruebas unitarias para toda función en `utils`.
-- El stack de pruebas está pendiente de definir (ver `CLAUDE.md`).
+- Stack: Vitest con `jsdom` y Testing Library; la preparación está en `src/test/setup.ts`. Comandos: `pnpm test`, `pnpm lint` y `pnpm typecheck`.
 
 ## Decisiones pendientes
 
@@ -120,4 +122,5 @@ Reglas de archivos:
 | `date-fns` para fechas | Aprobado (Fase 0) |
 | `rsuite-table` o alternativa para tablas | Pendiente de evaluación (Fase 5b) |
 | Colección de movimiento en Figma | Pendiente |
-| Stack de pruebas | Pendiente (Joan compartirá la propuesta) |
+| Stack de pruebas | Aprobado (Fase 0): Vitest y Testing Library |
+| Revisión automática de accesibilidad | Pendiente: `axe-core` es MPL-2.0, fuera de las licencias permitidas |

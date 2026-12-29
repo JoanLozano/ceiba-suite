@@ -66,6 +66,6 @@ Reglas:
 - Opus solo en cruces de fase y decisiones; no para revisar cada cambio.
 - Si una tarea necesita una dependencia nueva o cambia la API pública, se detiene y pregunta a Joan.
 
-## Pendiente
+## Pruebas y lint
 
-- Stack de pruebas: pendiente de definir.
+- Vitest con `jsdom` y Testing Library. Antes de abrir un PR: `pnpm test`, `pnpm lint`, `pnpm typecheck` y `pnpm build`.

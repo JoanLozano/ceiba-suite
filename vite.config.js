@@ -27,6 +27,10 @@ function componentEntries() {
 
 export default defineConfig({
   resolve: { alias: { '@': resolvePath('./src') } },
+  test: {
+    environment: 'jsdom',
+    setupFiles: ['./src/test/setup.ts'],
+  },
   build: {
     target: ['chrome111', 'safari16.4', 'firefox128'],
     minify: false,
