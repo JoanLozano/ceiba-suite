@@ -13,7 +13,7 @@ Leyenda: `[ ]` pendiente · `[~]` en curso · `[x]` terminada · `[!]` bloqueada
 | # | Tarea | Modelo | Criterio de aceptación | Estado |
 | --- | --- | --- | --- | --- |
 | 0.1 | Crear `package.json` de la librería: nombre `ceiba-suite`, `type: module`, `react` y `react-dom` como peer dependencies (19), `exports` por componente. | Sonnet | `pnpm install` sin errores. Versiones verificadas con `pnpm view`. | [x] |
-| 0.2 | Configurar TypeScript en `strict`, sin `any`, con alias `@/*`. | Sonnet | `pnpm tsc --noEmit` pasa sin errores. | [ ] |
+| 0.2 | Configurar TypeScript en `strict`, sin `any`, con alias `@/*`. | Sonnet | `pnpm tsc --noEmit` pasa sin errores. | [x] |
 | 0.3 | Configurar Vite en modo librería: salida ESM y `.d.ts` con `tsc --emitDeclarationOnly`. | Sonnet | `pnpm build` genera `dist/` con JS y `.d.ts`. Un proyecto JavaScript importa el paquete sin error. | [ ] |
 | 0.4 | Crear `src/tokens/theme.css` con `@theme` (sin `inline`) desde la colección "Semántico" y "Primitivos" de Figma. | Sonnet | Las clases `bg-primary`, `text-foreground`, etc. existen. Ningún valor fuera de los tokens. | [ ] |
 | 0.5 | Crear `utils/cn.ts` con `clsx` y `tailwind-merge`. | Haiku | Pruebas unitarias: el `className` del consumidor gana sobre la clase base. | [ ] |
