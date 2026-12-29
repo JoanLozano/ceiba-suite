@@ -17,7 +17,7 @@ Leyenda: `[ ]` pendiente · `[~]` en curso · `[x]` terminada · `[!]` bloqueada
 | 0.3 | Configurar Vite en modo librería: salida ESM y `.d.ts` con `tsc --emitDeclarationOnly`. | Sonnet | `pnpm build` genera `dist/` con JS y `.d.ts`. Un proyecto JavaScript importa el paquete sin error. | [x] |
 | 0.4 | Crear `src/tokens/theme.css` con `@theme` (sin `inline`) desde la colección "Semántico" y "Primitivos" de Figma. | Sonnet | Las clases `bg-primary`, `text-foreground`, etc. existen. Ningún valor fuera de los tokens. | [x] |
 | 0.5 | Crear `utils/cn.ts` con `clsx` y `tailwind-merge`. | Haiku | Pruebas unitarias: el `className` del consumidor gana sobre la clase base. | [ ] |
-| 0.6 | Instalar y configurar el stack de pruebas y lint (ESLint con límites como error). | Sonnet | Pendiente del stack de pruebas que Joan compartirá. | [!] |
+| 0.6 | Instalar y configurar el stack de pruebas y lint (ESLint con límites como error). | Sonnet | `pnpm test` y `pnpm lint` pasan. El lint rechaza `any`, archivos de más de 200 líneas, complejidad mayor que 10 e imports hacia capas superiores. | [x] |
 | 0.7 | Crear `CustomProvider` con `locale` (por defecto inglés) y `theme.colors`. | Sonnet | Pruebas: cambia el locale, aplica el color de tema como variable CSS sobre su contenedor. | [ ] |
 | 0.8 | Utilidades: `Animation`, `DOMHelper`, `VisuallyHidden`, `useMediaQuery`, `useBreakpointValue`. Una por PR. | Sonnet | Pruebas de comportamiento de cada una. Breakpoints de Tailwind. | [ ] |
 | 0.9 | Decidir overlays: Headless UI o Floating UI, con pruebas comparativas. Dejar la decisión en `docs/dependencias.md`. | Opus | Decisión documentada con motivo. Sin dependencia nueva sin aprobación de Joan. | [ ] |

@@ -67,5 +67,12 @@ La decisión se toma con pruebas de comportamiento contra la API de RSuite. Cual
 | `@types/react-dom` | Aprobar | Tipos de React DOM 19 (MIT). |
 | Vite | Aprobar | Build en modo librería (ver `docs/arquitectura.md`). Licencia MIT. |
 | Tailwind CSS | Aprobar | Estilos y tokens (`@theme`), versión 4. Licencia MIT. |
-| Stack de pruebas | Pendiente | Joan compartirá la propuesta. Se agregará aquí al aprobarla. |
-| Plugin de límites entre capas (p. ej. `eslint-plugin-boundaries`) | Evaluar | Refuerza la regla de dependencias entre capas sin depender de patrones de rutas relativas. |
+| `vitest` | Aprobar | Ejecuta las pruebas; reutiliza la configuración de Vite (MIT). |
+| `jsdom` | Aprobar | DOM para las pruebas (MIT). |
+| `@testing-library/react` y `@testing-library/dom` | Aprobar | Pruebas de comportamiento de componentes (MIT). |
+| `@testing-library/user-event` | Aprobar | Simula teclado y clic como lo hace una persona (MIT). |
+| `@testing-library/jest-dom` | Aprobar | Aserciones sobre el DOM (MIT). |
+| `eslint` y `@eslint/js` | Aprobar | Lint, con los límites como error (MIT). |
+| `typescript-eslint` | Aprobar | Lint de TypeScript; prohíbe `any` (MIT). |
+| `eslint-plugin-react-hooks` | Aprobar | Reglas de hooks (MIT). |
+| `eslint-plugin-boundaries` | Aprobar | Regla de dependencias entre capas. Resuelve imports con `eslint.resolver.js`, propio (MIT). |
