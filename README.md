@@ -15,6 +15,15 @@ ceiba-suite es un derivado de [RSuite](https://github.com/rsuite/rsuite) 6.3.1, 
 - [Dependencias](docs/dependencias.md)
 - [Historial de cambios](CHANGELOG.md)
 
+## Estilos
+
+La aplicación usa Tailwind CSS v4 e importa los estilos de la librería después de `tailwindcss`:
+
+```css
+@import 'tailwindcss';
+@import 'ceiba-suite/theme.css';
+```
+
 ## Requisitos
 
 - React 19

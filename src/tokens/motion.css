@@ -1,0 +1,127 @@
+/*
+ * Movimiento de `Animation`. Provisional: Figma aún no tiene tokens de duración ni de curvas.
+ * Los `keyframes` son los de RSuite 6.3.1 (MIT). `ceiba-suite` no los desactiva con
+ * `motion-reduce:` porque `reduceMotion` debe poder imponerse sobre la preferencia del sistema.
+ */
+@theme {
+  --animate-bounce-in: ceiba-bounce-in 300ms var(--ease-out) forwards;
+  --animate-bounce-out: ceiba-bounce-out 300ms var(--ease-in) forwards;
+  --animate-slide-in-top: ceiba-slide-in-top 300ms var(--ease-in-out) forwards;
+  --animate-slide-out-top: ceiba-slide-out-top 300ms var(--ease-in) forwards;
+  --animate-slide-in-right: ceiba-slide-in-right 300ms var(--ease-in-out) forwards;
+  --animate-slide-out-right: ceiba-slide-out-right 300ms var(--ease-in) forwards;
+  --animate-slide-in-bottom: ceiba-slide-in-bottom 300ms var(--ease-in-out) forwards;
+  --animate-slide-out-bottom: ceiba-slide-out-bottom 300ms var(--ease-in) forwards;
+  --animate-slide-in-left: ceiba-slide-in-left 300ms var(--ease-in-out) forwards;
+  --animate-slide-out-left: ceiba-slide-out-left 300ms var(--ease-in) forwards;
+
+  @keyframes ceiba-bounce-in {
+    from {
+      opacity: 0;
+      transform: scale(0.8);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  @keyframes ceiba-bounce-out {
+    from {
+      opacity: 1;
+      transform: scale(1);
+    }
+    to {
+      opacity: 0;
+      transform: scale(0.8);
+    }
+  }
+
+  @keyframes ceiba-slide-in-top {
+    from {
+      opacity: 0;
+      transform: translate3d(0, -100%, 0);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes ceiba-slide-out-top {
+    from {
+      opacity: 1;
+      transform: none;
+    }
+    to {
+      opacity: 0;
+      transform: translate3d(0, -100%, 0);
+    }
+  }
+
+  @keyframes ceiba-slide-in-right {
+    from {
+      opacity: 0;
+      transform: translate3d(100%, 0, 0);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes ceiba-slide-out-right {
+    from {
+      opacity: 1;
+      transform: none;
+    }
+    to {
+      opacity: 0;
+      transform: translate3d(100%, 0, 0);
+    }
+  }
+
+  @keyframes ceiba-slide-in-bottom {
+    from {
+      opacity: 0;
+      transform: translate3d(0, 100%, 0);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes ceiba-slide-out-bottom {
+    from {
+      opacity: 1;
+      transform: none;
+    }
+    to {
+      opacity: 0;
+      transform: translate3d(0, 100%, 0);
+    }
+  }
+
+  @keyframes ceiba-slide-in-left {
+    from {
+      opacity: 0;
+      transform: translate3d(-100%, 0, 0);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  @keyframes ceiba-slide-out-left {
+    from {
+      opacity: 1;
+      transform: none;
+    }
+    to {
+      opacity: 0;
+      transform: translate3d(-100%, 0, 0);
+    }
+  }
+}

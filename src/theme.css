@@ -1,0 +1,6 @@
+/* Entrada de `ceiba-suite/theme.css`. Importar después de `tailwindcss`. */
+@import './tokens/theme.css';
+@import './tokens/motion.css';
+
+/* La aplicación no lee `node_modules` por defecto: hay que señalar las clases de la librería. */
+@source './**/*.js';

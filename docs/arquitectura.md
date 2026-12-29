@@ -87,7 +87,9 @@ Reglas de archivos:
 - El estado vive en hooks. El componente recibe estado controlado o no controlado con el mismo patrón que RSuite (`value` / `defaultValue`, `open` / `defaultOpen`).
 - Foco, teclado, atajos y gestión de capas (Modal, Drawer, Popover) se implementan una vez en `primitives` y se reutilizan.
 - El posicionamiento de Popover, Tooltip, Dropdown y pickers viene de `primitives/Positioner`. Su implementación depende de la decisión sobre `@floating-ui/react` (ver `docs/dependencias.md`).
-- Las animaciones usan transiciones de CSS con los tokens de movimiento, con respaldo sin animación y respeto por `prefers-reduced-motion`. No hay animaciones en JavaScript por defecto.
+- Las animaciones usan transiciones y `keyframes` de CSS, con respaldo sin animación y respeto por `prefers-reduced-motion`. No hay animaciones en JavaScript por defecto.
+- El movimiento es provisional hasta que Figma defina sus tokens: `duration-300` y las curvas de Tailwind, con los `keyframes` de RSuite en `src/tokens/motion.css`.
+- `Animation` apaga el movimiento desde JavaScript (no con `motion-reduce:`), para que `reduceMotion` pueda imponerse sobre la preferencia del sistema.
 
 ## Accesibilidad
 
@@ -101,6 +103,7 @@ Reglas de archivos:
 - Gestor de paquetes: pnpm.
 - Build: Vite en modo librería, con salida ESM y tipos TypeScript.
 - El código publicado usa imports relativos con extensión `.js` (`./Button.js`). `tsc` no traduce el alias `@/` en los `.d.ts`, y sin extensión los tipos no resuelven en proyectos con `moduleResolution: nodenext`.
+- `ceiba-suite/theme.css` publica los tokens, el movimiento y el `@source` de la librería. La aplicación lo importa después de `tailwindcss`.
 - Exports por componente (`ceiba-suite/Button`, etc.) para que las aplicaciones solo carguen lo que usan, y un export principal para el resto.
 - `react` y `react-dom` son peer dependencies (React 19). Ninguna otra dependencia de runtime se publica sin estar aprobada en `docs/dependencias.md`.
 - Navegadores mínimos: Chrome 111, Safari 16.4, Firefox 128.

@@ -19,7 +19,7 @@ Leyenda: `[ ]` pendiente · `[~]` en curso · `[x]` terminada · `[!]` bloqueada
 | 0.5 | Crear `utils/cn.ts` con `clsx` y `tailwind-merge`. | Haiku | Pruebas unitarias: el `className` del consumidor gana sobre la clase base. | [x] |
 | 0.6 | Instalar y configurar el stack de pruebas y lint (ESLint con límites como error). | Sonnet | `pnpm test` y `pnpm lint` pasan. El lint rechaza `any`, archivos de más de 200 líneas, complejidad mayor que 10 e imports hacia capas superiores. | [x] |
 | 0.7 | Crear `CustomProvider` con `locale` (por defecto inglés), `rtl` y `colors`. | Sonnet | Pruebas: cambia el locale, aplica el color de tema como variable CSS sobre su contenedor. | [x] |
-| 0.8 | Utilidades: `Animation`, `DOMHelper`, `VisuallyHidden`, `useMediaQuery`, `useBreakpointValue`. Una por PR. | Sonnet | Pruebas de comportamiento de cada una. Breakpoints de Tailwind. | [ ] |
+| 0.8 | Utilidades: `Animation`, `DOMHelper`, `VisuallyHidden`, `useMediaQuery`, `useBreakpointValue`. Una por PR. | Sonnet | Pruebas de comportamiento de cada una. Breakpoints de Tailwind. `Animation`: hecha. | [~] |
 | 0.9 | Decidir overlays: Headless UI o Floating UI, con pruebas comparativas. Dejar la decisión en `docs/dependencias.md`. | Opus | Decisión documentada con motivo. Sin dependencia nueva sin aprobación de Joan. | [ ] |
 | 0.10 | Configurar Changesets y el flujo de `CHANGELOG.md`. | Haiku | `pnpm changeset` crea un archivo válido. | [ ] |
 | 0.11 | Implementar `Button` como referencia: props de RSuite, estados (`disabled`, `loading`), foco visible, pruebas de comportamiento, revisión a 375, 768 y 1280 px. | Sonnet | Pruebas en verde. Revisión de accesibilidad registrada en el PR. | [ ] |

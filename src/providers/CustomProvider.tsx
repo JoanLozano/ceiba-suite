@@ -18,6 +18,8 @@ export interface CustomProviderProps {
   rtl?: boolean;
   /** Reemplaza colores semánticos para el contenido de este provider. */
   colors?: Partial<Record<ThemeColor, string>>;
+  /** Reduce las animaciones. Si se omite, se usa la preferencia del sistema. */
+  reduceMotion?: boolean;
   children?: ReactNode;
 }
 
@@ -38,9 +40,13 @@ export function CustomProvider({
   locale = defaultCustomValue.locale,
   rtl,
   colors,
+  reduceMotion,
   children,
 }: CustomProviderProps) {
-  const value = useMemo(() => ({ locale, rtl: rtl ?? defaultCustomValue.rtl }), [locale, rtl]);
+  const value = useMemo(
+    () => ({ locale, rtl: rtl ?? defaultCustomValue.rtl, reduceMotion }),
+    [locale, rtl, reduceMotion],
+  );
 
   return (
     <CustomContext value={value}>
