@@ -6,24 +6,19 @@ Librería de componentes de React con Tailwind CSS v4 y tokens de diseño de Fig
 
 ## Basado en RSuite
 
-ceiba-suite es un derivado de [RSuite](https://github.com/rsuite/rsuite) 6.3.1, publicado bajo licencia MIT.
+ceiba-suite es un derivado de [RSuite](https://github.com/rsuite/rsuite) 6.3.1, publicado bajo licencia MIT. Conserva la API de RSuite donde existe y reemplaza sus estilos y dependencias.
 
-## Fases
+## Documentación
 
-- **Fase 0:** Fundación
-- **Fase 1:** Base de UI
-- **Fase 1b:** Integración de formularios
-- **Fase 2:** Feedback y overlays
-- **Fase 2b:** Hooks de feedback
-- **Fase 3:** Navegación
-- **Fase 4a:** Entrada avanzada
-- **Fase 4b:** Pickers
-- **Fase 4c:** Búsqueda y locale
-- **Fase 5a:** Fechas
-- **Fase 5b:** Tablas
-- **Fase 5c:** Datos y media
+- [Fases y componentes](docs/fases.md)
+- [Principios de diseño y de código](docs/principios.md)
+- [Dependencias](docs/dependencias.md)
+- [Historial de cambios](CHANGELOG.md)
 
-Los componentes de cada fase están en [docs/fases.md](docs/fases.md).
+## Requisitos
+
+- React 19
+- Chrome 111, Safari 16.4 o Firefox 128 en adelante
 
 ## Licencia
 
