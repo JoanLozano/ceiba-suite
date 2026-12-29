@@ -56,7 +56,13 @@ Reglas de archivos:
 - Los tokens salen de Figma: colección "Primitivos" (escalas de color, espaciado, tipografía, radios, sombras), colección "Semántico" (background, foreground, primary, border, danger, success) y colección "Tipografía".
 - En `src/tokens/theme.css` se traducen a `@theme` de Tailwind v4. Los semánticos son los que usan los componentes; los primitivos solo se referencian desde ahí.
 - El modo oscuro cambia los valores de los semánticos (por ejemplo, con un selector de clase en `:root` o `[data-theme]`), no con clases `dark:` en los componentes.
+- Configuración por proyecto: `CustomProvider` acepta `theme.colors` y lo aplica como variables CSS sobre su contenedor. Por ahora solo colores.
 - Movimiento (duraciones y curvas): pendiente de definir como colección en Figma. Mientras tanto, los valores vienen de `docs/principios.md` cuando se agregue esa sección.
+
+## Tipado y distribución
+
+- El código fuente es TypeScript, en modo `strict`. Sin `any`.
+- La build publica JavaScript (ESM) y archivos `.d.ts`. Un proyecto en JavaScript importa la librería igual que uno en TypeScript, sin configuración de tipos.
 
 ## Props y API pública
 
@@ -107,8 +113,8 @@ Reglas de archivos:
 
 | Tema | Estado |
 | --- | --- |
-| `@floating-ui/react` para posicionamiento | Pendiente de aprobación (Fase 2) |
-| `date-fns` para fechas | Pendiente de aprobación (Fase 5a) |
+| Overlays: `@floating-ui/react` o `@headlessui/react` | Pendiente de evaluación (Fase 2) |
+| `date-fns` para fechas | Aprobado (Fase 0) |
 | `rsuite-table` o alternativa para tablas | Pendiente de evaluación (Fase 5b) |
 | Colección de movimiento en Figma | Pendiente |
 | Stack de pruebas | Pendiente (Joan compartirá la propuesta) |
