@@ -45,7 +45,7 @@ Estos principios aplican a todo el código del proyecto. El código va en inglé
 
 - Transiciones con utilidades de Tailwind (`transition`, `duration-*`, `ease-*`) y curvas tipo iOS como tokens.
 - Entradas con `starting:` como mejora progresiva; sin soporte, no se anima.
-- Todo movimiento va con `motion-safe:`, o se desactiva con `motion-reduce:`.
+- Todo movimiento va con `motion-safe:`, o se desactiva con `motion-reduce:`. Excepción: `Animation`, que lo apaga desde JavaScript para respetar `reduceMotion`.
 - Sin animaciones en JavaScript por defecto.
 
 ## Tipado

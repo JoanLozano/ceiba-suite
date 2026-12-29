@@ -25,7 +25,21 @@ function componentEntries() {
   );
 }
 
+// El CSS se publica tal cual: lo compila el Tailwind de la aplicación.
+function publishCss() {
+  return {
+    name: 'ceiba-publish-css',
+    generateBundle() {
+      for (const fileName of ['theme.css', 'tokens/theme.css', 'tokens/motion.css']) {
+        const source = readFileSync(resolvePath(`./src/${fileName}`), 'utf8');
+        this.emitFile({ type: 'asset', fileName, source });
+      }
+    },
+  };
+}
+
 export default defineConfig({
+  plugins: [publishCss()],
   resolve: { alias: { '@': resolvePath('./src') } },
   test: {
     environment: 'jsdom',
